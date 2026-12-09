@@ -12,7 +12,13 @@ This is a simple To-Do List web application built using HTML, CSS and JavaScript
 - Filter tasks by All, Active and Done.
 - Count remaining tasks.
 - Save tasks using localStorage.
-
+- How to use JavaScript to build a Todo List.
+- How to add, delete and complete tasks.
+- How to use localStorage.
+- How to use async and await.
+- How to fetch data from an API.
+- How to handle errors using try and catch.
+- How to send data using POST requests.
 ## Technologies Used
 - HTML
 - CSS
